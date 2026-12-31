@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "AIM Supervisory Interface Specification v0.3"
+message: "Public evaluation interface for dual-helix human-AI coupling base pairs."
+type: software
+authors:
+  - family-names: Lagos
+    given-names: Christopher Troy
+    affiliation: "Leading Industrial Design, LLC"
+version: 0.3.0
+date-released: 2026-12-30
+license: CC-BY-4.0
+url: "https://lidinnovationsllc.com/aim-spec"
+repository-code: "https://github.com/cl295/aim-supervisory-interface"
+keywords:
+  - alignment-integration-model
+  - human-ai-coupling
+  - inspect-ai
+  - supervisory-control
+  - agentic-oversight
